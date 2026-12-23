@@ -84,7 +84,7 @@ const SHEETS = [
       '2. Bueno... Tus locuras van con las mias. \n\n' +
       '3. En serio, somos 2 de rompecabezas con orillas curvas. Pero cuando los unes se puede ver toda la imagen. \n\n'+
       '4. No tienes que ser un superheroe para quedarte con la chica... La chica correcta hara salir al heroe que tienes dentro. \n\n'+
-      '5. Juro que te buscare en la primera vida y podre "Careless Whisper" en mi radio o casetera najo tu ventana... WHAAM!!! \n\n'+
+      '5. Juro que te buscare en la primera vida y pondre "Careless Whisper" en mi radio o casetera bajo tu ventana... WHAAM!!! \n\n'+
       '6. Besame como si me hubieras extrañado. \n\n'+
       'I loveee youuu pinki pieee 😽💕💕💕💕'
   },
@@ -96,9 +96,9 @@ const SHEETS = [
       { cover: 'portada2.jpeg', artist: 'Rio Roma' }
     ],
     text:
-      'Entre toda esta tematica de Navidad y el frio. Hay otra cosa que me importa más que un regalo de naidad:Eres tu. Estos 7 meses, han sido mucho más que confirma que: Entre tanta gente, tantos planos o tantas fechas, tu eres a la que quiero para toditititia la vidaaaaaaa.\n\n' +
+      'Entre toda esta tematica de Navidad y el frio. Hay otra cosa que me importa más que un regalo de naidad:Eres tu. Estos 7 meses, han sido mucho más que confirmacion que: Entre tanta gente, tantos planos o tantas fechas, tu eres a la que quiero para toditititia la vidaaaaaaa.\n\n' +
       'A veces. me pasa que, sin planearlo me moviste del piso y me cambiaste de tono a mi vida. pero todo el centro, es ese alivio que llegue a encontrar, al hablarte y las ganas de siempre elegirte. \n\n'+
-      'Y si, te dedico esas 2 canciones, mas la ultima. Aunque las 2 tienen lo mismo que quiero decirte JSJSJSSJ, porque yo no sabria decirte lo mismo que dice estas cancion, es tanto el amor que te tengo que necesito del recurso mas bonito para decirle a alguien tan hermosa como tu, del amor que te tengo.'
+      'Y si, te dedico esas 2 canciones, mas la ultima. Aunque las 2 tienen lo mismo que quiero decirte JSJSJSSJ, porque yo no sabria decirte lo mismo que dicen estas cancion, es tanto el amor que te tengo que necesito del recurso mas bonito para decirle a alguien tan hermosa como tu, del amor que te tengo.'
   }
 ];
 
